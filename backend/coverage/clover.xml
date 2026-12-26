@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1797954218519" clover="3.2.0">
+  <project timestamp="1797954218519" name="All files">
+    <metrics statements="83" coveredstatements="83" conditionals="35" coveredconditionals="29" methods="17" coveredmethods="17" elements="135" coveredelements="129" complexity="0" loc="83" ncloc="83" packages="2" files="4" classes="4"/>
+    <package name="spatial">
+      <metrics statements="73" coveredstatements="73" conditionals="35" coveredconditionals="29" methods="17" coveredmethods="17"/>
+      <file name="spatial.controller.ts" path="C:\_MiCarpeta\node.js\08-Node-NestJS-React-PostGis-AreaEstudio-Kmeans\backend\src\spatial\spatial.controller.ts">
+        <metrics statements="10" coveredstatements="10" conditionals="10" coveredconditionals="9" methods="4" coveredmethods="4"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="9" count="3" type="cond" truecount="3" falsecount="1"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="15" count="1" type="cond" truecount="2" falsecount="0"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="20" count="1" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="25" count="1" type="cond" truecount="2" falsecount="0"/>
+      </file>
+      <file name="spatial.service.ts" path="C:\_MiCarpeta\node.js\08-Node-NestJS-React-PostGis-AreaEstudio-Kmeans\backend\src\spatial\spatial.service.ts">
+        <metrics statements="63" coveredstatements="63" conditionals="25" coveredconditionals="20" methods="13" coveredmethods="13"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="21" count="2" type="stmt"/>
+        <line num="25" count="6" type="cond" truecount="6" falsecount="2"/>
+        <line num="28" count="6" type="stmt"/>
+        <line num="42" count="1" type="stmt"/>
+        <line num="43" count="1" type="stmt"/>
+        <line num="44" count="1" type="stmt"/>
+        <line num="50" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="53" count="1" type="stmt"/>
+        <line num="55" count="1" type="stmt"/>
+        <line num="71" count="1" type="stmt"/>
+        <line num="74" count="1" type="stmt"/>
+        <line num="83" count="3" type="stmt"/>
+        <line num="101" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="102" count="1" type="stmt"/>
+        <line num="106" count="2" type="stmt"/>
+        <line num="107" count="2" type="stmt"/>
+        <line num="109" count="2" type="cond" truecount="4" falsecount="0"/>
+        <line num="110" count="1" type="stmt"/>
+        <line num="114" count="2" type="stmt"/>
+        <line num="124" count="1" type="stmt"/>
+        <line num="127" count="1" type="stmt"/>
+        <line num="128" count="2" type="stmt"/>
+        <line num="131" count="1" type="stmt"/>
+        <line num="134" count="1" type="stmt"/>
+        <line num="137" count="2" type="stmt"/>
+        <line num="141" count="2" type="stmt"/>
+        <line num="142" count="4" type="stmt"/>
+        <line num="143" count="4" type="stmt"/>
+        <line num="146" count="4" type="stmt"/>
+        <line num="147" count="8" type="stmt"/>
+        <line num="148" count="8" type="stmt"/>
+        <line num="149" count="8" type="stmt"/>
+        <line num="151" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="152" count="6" type="stmt"/>
+        <line num="153" count="6" type="stmt"/>
+        <line num="157" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="158" count="1" type="stmt"/>
+        <line num="159" count="1" type="stmt"/>
+        <line num="163" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="167" count="1" type="stmt"/>
+        <line num="169" count="4" type="stmt"/>
+        <line num="171" count="2" type="cond" truecount="1" falsecount="1"/>
+        <line num="173" count="2" type="stmt"/>
+        <line num="174" count="2" type="stmt"/>
+        <line num="175" count="2" type="stmt"/>
+        <line num="178" count="2" type="stmt"/>
+        <line num="179" count="2" type="stmt"/>
+        <line num="180" count="2" type="stmt"/>
+        <line num="181" count="2" type="stmt"/>
+        <line num="185" count="2" type="stmt"/>
+        <line num="195" count="1" type="stmt"/>
+        <line num="197" count="2" type="stmt"/>
+        <line num="198" count="4" type="stmt"/>
+        <line num="199" count="2" type="stmt"/>
+        <line num="201" count="2" type="stmt"/>
+        <line num="206" count="2" type="stmt"/>
+        <line num="219" count="2" type="stmt"/>
+        <line num="233" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="spatial.entities">
+      <metrics statements="10" coveredstatements="10" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <file name="data-point.entity.ts" path="C:\_MiCarpeta\node.js\08-Node-NestJS-React-PostGis-AreaEstudio-Kmeans\backend\src\spatial\entities\data-point.entity.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="15" count="2" type="stmt"/>
+        <line num="23" count="2" type="stmt"/>
+      </file>
+      <file name="study-area.entity.ts" path="C:\_MiCarpeta\node.js\08-Node-NestJS-React-PostGis-AreaEstudio-Kmeans\backend\src\spatial\entities\study-area.entity.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+        <line num="19" count="2" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
